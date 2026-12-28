@@ -74,6 +74,11 @@ export const ADD_ONS = [
   },
 ];
 
+// Add-ons customers can select on the booking page
+export const BOOKING_ADD_ONS = ADD_ONS.filter(
+  (addon) => addon.name !== "Preventive Maintenance"
+);
+
 export const WHY_CHOOSE_US = [
   {
     title: "Experienced Technicians",

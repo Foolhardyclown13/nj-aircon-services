@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { BUSINESS, SERVICE_CATEGORIES, SERVICE_AREAS, ADD_ONS } from "@/lib/constants";
+import { BUSINESS, SERVICE_CATEGORIES, SERVICE_AREAS, BOOKING_ADD_ONS } from "@/lib/constants";
 
 const TIME_SLOTS = [
   { value: "09:00", label: "9:00 AM" },
@@ -532,7 +532,7 @@ export default function BookPage() {
                     Add-On Services <span className="text-gray-400 font-normal">(optional)</span>
                   </p>
                   <div className="flex flex-col gap-3">
-                    {ADD_ONS.map((addon) => (
+                    {BOOKING_ADD_ONS.map((addon) => (
                       <label key={addon.name} className="flex items-start gap-3 bg-white border border-sky-200 rounded-xl px-4 py-3 cursor-pointer hover:border-primary transition-colors">
                         <input
                           type="checkbox"
