@@ -6,16 +6,16 @@ import Footer from "@/components/Footer";
 import { BUSINESS, REPAIR, SERVICE_AREAS } from "@/lib/constants";
 
 const PAGE_URL = "https://njairconservices.com/aircon-repair";
-const TITLE = "Aircon Repair in Alabel & General Santos City | NJ Aircon Services";
-const DESCRIPTION = `Aircon not cooling, leaking, or not turning on? Book an aircon check-up for ₱${REPAIR.checkUpFee} in Alabel, General Santos City, Malapatan, and Polomolok.`;
+const TITLE = "Aircon Repair in General Santos City (GenSan) | NJ Aircon Services";
+const DESCRIPTION = `Aircon not cooling, leaking, or not turning on? Book an aircon check-up for ₱${REPAIR.checkUpFee} in General Santos City, Alabel, Malapatan, and Polomolok.`;
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
-    "aircon repair Alabel",
     "aircon repair General Santos City",
     "aircon repair GenSan",
+    "aircon repair Alabel",
     "aircon repair Sarangani",
     "aircon check-up General Santos City",
   ],
@@ -46,12 +46,6 @@ const serviceSchema = {
     "@type": "LocalBusiness",
     name: BUSINESS.name,
     telephone: BUSINESS.phone,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Alabel",
-      addressRegion: "Sarangani Province",
-      addressCountry: "PH",
-    },
   },
   areaServed: SERVICE_AREAS.map((area) => area.name),
   offers: {
@@ -96,7 +90,7 @@ export default function AirconRepairPage() {
       <section className="pt-28 pb-16 bg-light-blue">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h1 className="font-poppins font-extrabold text-4xl sm:text-5xl text-navy mb-4">
-            Aircon Repair in Alabel &amp; General Santos City
+            Aircon Repair in General Santos City
           </h1>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto mb-8">
             Aircon not cooling, leaking, or not turning on? We&apos;ll check your
@@ -112,7 +106,7 @@ export default function AirconRepairPage() {
           <div className="relative h-80 md:h-96 rounded-2xl overflow-hidden shadow-lg">
             <Image
               src="/images/ac-cleaning-4.jpg"
-              alt="Technicians checking a split type aircon outdoor unit in Sarangani Province"
+              alt="Technicians checking a split type aircon outdoor unit, NJ Aircon Services serving General Santos City"
               fill
               className="object-cover"
             />

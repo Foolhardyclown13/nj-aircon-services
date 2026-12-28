@@ -6,11 +6,11 @@ export default function ServiceAreas() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-14">
           <h2 className="font-poppins font-extrabold text-3xl sm:text-4xl text-navy mb-4">
-            We Serve Alabel, General Santos City &amp; South Cotabato
+            Serving General Santos City &amp; Nearby Areas
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
-            We cover Alabel and nearby cities — fast, reliable service wherever
-            you are in Sarangani Province and South Cotabato.
+            General Santos City is our main service area. We also cover Alabel,
+            Malapatan, and Polomolok.
           </p>
         </div>
 

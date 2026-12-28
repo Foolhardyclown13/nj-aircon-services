@@ -6,9 +6,9 @@ import Footer from "@/components/Footer";
 import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "About Us | NJ Aircon Services — Alabel, Sarangani Province",
+  title: "About Us | Aircon Cleaning in General Santos City | NJ Aircon Services",
   description:
-    "Learn about NJ Aircon Services — your trusted local aircon cleaning experts in Alabel, General Santos City, Malapatan, and Polomolok, Sarangani Province.",
+    "Learn about NJ Aircon Services — your trusted local aircon cleaning experts serving General Santos City, Alabel, Malapatan, and Polomolok.",
   alternates: { canonical: "https://njairconservices.com/about" },
 };
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
             About NJ Aircon Services
           </h1>
           <p className="text-gray-500 text-lg max-w-2xl mx-auto">
-            Your trusted local aircon cleaning team in Alabel, Sarangani Province.
+            Your trusted local aircon cleaning team serving General Santos City.
             We keep homes cool and aircons running efficiently.
           </p>
         </div>
@@ -36,7 +36,7 @@ export default function AboutPage() {
           <div className="relative h-72 md:h-full min-h-64 rounded-2xl overflow-hidden shadow-lg">
             <Image
               src="/images/ac-cleaning-3.jpg"
-              alt="NJ Aircon Services team working in Alabel Sarangani Province"
+              alt="NJ Aircon Services technicians at work, serving General Santos City"
               fill
               className="object-cover"
             />
@@ -47,10 +47,9 @@ export default function AboutPage() {
             </h2>
             <div className="flex flex-col gap-4 text-gray-600 leading-relaxed">
               <p>
-                NJ Aircon Services is a home service business based in
-                <strong> Alabel, Sarangani Province</strong>. We specialize in
-                aircon cleaning and maintenance for homes and small businesses
-                across Sarangani Province and South Cotabato.
+                NJ Aircon Services is a home service business serving
+                <strong> General Santos City</strong> and nearby areas. We specialize in aircon cleaning
+                and repair for homes and small businesses.
               </p>
               <p>
                 We started this business because we saw how many homeowners in
@@ -98,7 +97,7 @@ export default function AboutPage() {
             Where We Operate
           </h2>
           <p className="text-gray-500 mb-10 max-w-xl mx-auto">
-            We&apos;re based in Alabel and serve the following areas:
+            General Santos City is our main service area, and we also cover nearby towns:
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             {SERVICE_AREAS.map((area) => (

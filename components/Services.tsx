@@ -8,7 +8,7 @@ export default function Services() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-14">
           <h2 className="font-poppins font-extrabold text-3xl sm:text-4xl text-navy mb-4">
-            Aircon Cleaning Services in Sarangani Province
+            Aircon Cleaning Services in General Santos City
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
             Transparent, affordable rates for every cleaning need — no hidden
@@ -64,7 +64,7 @@ export default function Services() {
         {/* Photo gallery */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { src: "/images/ac-cleaning-1.jpg", alt: "Aircon cleaning service in Alabel Sarangani Province" },
+            { src: "/images/ac-cleaning-1.jpg", alt: "Aircon cleaning service by NJ Aircon Services, serving General Santos City" },
             { src: "/images/ac-cleaning-2.jpg", alt: "Window type aircon cleaning in General Santos City" },
             { src: "/images/ac-cleaning-3.jpg", alt: "Professional aircon maintenance in Malapatan" },
             { src: "/images/ac-cleaning-4.jpg", alt: "Split type aircon outdoor unit cleaning in Polomolok" },

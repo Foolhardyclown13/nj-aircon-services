@@ -31,8 +31,8 @@ export default function Testimonials() {
             What Our Customers Say
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
-            Real feedback from homeowners across Sarangani Province and General
-            Santos City.
+            Real feedback from homeowners across General Santos City and
+            Sarangani Province.
           </p>
         </div>
 

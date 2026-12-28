@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Get an Aircon Cleaning Quote | NJ Aircon Services",
+  title: "Aircon Cleaning Quote in General Santos City | NJ Aircon Services",
   description:
-    "Request an aircon cleaning quote for your home or business in Alabel, General Santos City, Malapatan, and Polomolok, Sarangani Province.",
+    "Request an aircon cleaning quote for your home or business in General Santos City. Also serving Alabel, Malapatan, and Polomolok.",
   alternates: { canonical: "https://njairconservices.com/get-a-quote" },
 };
 

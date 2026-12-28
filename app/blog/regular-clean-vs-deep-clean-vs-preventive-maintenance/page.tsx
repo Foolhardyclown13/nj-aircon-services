@@ -8,12 +8,13 @@ import { BUSINESS } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Window Type vs Split Type Aircon Cleaning in the Philippines | NJ Aircon Services",
   description:
-    "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers, how long it takes, and how much it costs in Sarangani Province.",
+    "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers, how long it takes, and how much it costs in General Santos City.",
   keywords: [
     "window type aircon cleaning Philippines",
     "split type aircon cleaning Philippines",
-    "aircon cleaning services Sarangani",
     "aircon cleaning General Santos City",
+    "aircon cleaning GenSan",
+    "aircon cleaning services Sarangani",
     "aircon cleaning price Alabel",
   ],
   alternates: {
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Window Type vs Split Type Aircon Cleaning | NJ Aircon Services",
     description:
-      "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers and how much it costs in Sarangani Province.",
+      "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers and how much it costs in General Santos City.",
     url: "https://njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
     type: "article",
     siteName: "NJ Aircon Services",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
         url: "https://njairconservices.com/images/blog-regular-vs-deep.jpg",
         width: 1200,
         height: 630,
-        alt: "NJ Aircon Services technicians performing aircon service in Alabel Sarangani Province",
+        alt: "NJ Aircon Services technicians performing aircon service, serving General Santos City",
       },
     ],
   },
@@ -41,7 +42,7 @@ const blogPostingSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Window Type vs Split Type Aircon Cleaning in the Philippines: What's the Difference?",
-  "description": "A clear breakdown of Window Type and Split Type aircon cleaning services in Sarangani Province — what each covers, how long it takes, and pricing.",
+  "description": "A clear breakdown of Window Type and Split Type aircon cleaning services in General Santos City — what each covers, how long it takes, and pricing.",
   "image": "https://njairconservices.com/images/blog-regular-vs-deep.jpg",
   "datePublished": "2026-04-19",
   "dateModified": "2026-12-29",
@@ -75,7 +76,7 @@ const faqSchema = {
       "name": "How much does aircon cleaning cost in General Santos City?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NJ Aircon Services charges from ₱650 per unit for Window Type aircon cleaning and from ₱925 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
+        "text": "NJ Aircon Services charges from ₱650 per unit for Window Type aircon cleaning and from ₱925 per unit for Split Type cleaning in General Santos City and nearby areas.",
       },
     },
   ],
@@ -106,7 +107,7 @@ export default function BlogPostRegularVsDeep() {
           <div className="relative h-96 sm:h-[500px] rounded-2xl overflow-hidden shadow-lg mb-10">
             <Image
               src="/images/blog-regular-vs-deep.jpg"
-              alt="NJ Aircon Services technicians performing aircon service in Alabel Sarangani Province"
+              alt="NJ Aircon Services technicians performing aircon service, serving General Santos City"
               fill
               className="object-cover"
               style={{ objectPosition: "72% 15%" }}
@@ -124,7 +125,7 @@ export default function BlogPostRegularVsDeep() {
               require different cleaning procedures.
             </p>
             <p className="leading-relaxed">
-              If you&apos;re in Sarangani Province or General Santos City, here&apos;s a clear
+              If you&apos;re in General Santos City or a nearby town, here&apos;s a clear
               breakdown of what each service covers, how long it takes, and how much
               it costs.
             </p>
@@ -272,7 +273,7 @@ export default function BlogPostRegularVsDeep() {
                   },
                   {
                     q: "How much does aircon cleaning cost in General Santos City?",
-                    a: "NJ Aircon Services charges from ₱650 per unit for Window Type and from ₱925 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
+                    a: "NJ Aircon Services charges from ₱650 per unit for Window Type and from ₱925 per unit for Split Type cleaning in General Santos City and nearby areas.",
                   },
                 ].map((faq) => (
                   <div key={faq.q} className="border border-sky-100 rounded-xl overflow-hidden">
@@ -290,7 +291,7 @@ export default function BlogPostRegularVsDeep() {
             {/* CTA */}
             <div className="bg-navy rounded-2xl p-8 text-white text-center">
               <h3 className="font-poppins font-bold text-xl mb-3">
-                Book Aircon Cleaning in Alabel or General Santos City
+                Book Aircon Cleaning in General Santos City
               </h3>
               <p className="text-gray-300 text-sm mb-6">
                 Not sure what your unit needs? Just call or message us — we&apos;ll

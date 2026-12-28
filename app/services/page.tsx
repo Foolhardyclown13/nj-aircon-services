@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,9 +6,9 @@ import PriceSelector from "@/components/PriceSelector";
 import { SERVICE_CATEGORIES, BUSINESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Aircon Cleaning Services & Pricing | NJ Aircon Services",
+  title: "Aircon Cleaning Prices in General Santos City | NJ Aircon Services",
   description:
-    "Window Type and Split Type inverter aircon cleaning in Alabel, General Santos City, Malapatan, and Polomolok. Transparent pricing by HP — no hidden charges.",
+    "Window Type and Split Type aircon cleaning in General Santos City, Alabel, Malapatan, and Polomolok. Transparent pricing by HP — no hidden charges.",
   alternates: { canonical: "https://njairconservices.com/services" },
 };
 
@@ -22,12 +21,12 @@ export default function ServicesPage() {
       <section className="pt-28 pb-16 bg-light-blue">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h1 className="font-poppins font-extrabold text-4xl sm:text-5xl text-navy mb-4">
-            Our Aircon Cleaning Services
+            Aircon Cleaning Services in General Santos City
           </h1>
           <p className="text-gray-500 text-lg max-w-2xl mx-auto">
-            Professional aircon cleaning for homes and businesses in Alabel,
-            General Santos City, Malapatan, and Polomolok. Priced by unit type
-            and horsepower — no hidden charges.
+            Professional aircon cleaning for homes and businesses in General
+            Santos City, plus Alabel, Malapatan, and Polomolok. Priced by unit
+            type and horsepower — no hidden charges.
           </p>
         </div>
       </section>
@@ -38,14 +37,6 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {SERVICE_CATEGORIES.map((service) => (
               <div key={service.name} className="bg-light-blue rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col">
-                <div className="relative h-48">
-                  <Image
-                    src="/images/ac-cleaning-1.jpg"
-                    alt={`${service.name} aircon cleaning service in Alabel and General Santos City`}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
                 <div className="p-7 flex flex-col flex-1">
                   <h2 className="font-poppins font-extrabold text-lg text-navy leading-tight mb-2">
                     {service.name}

@@ -396,7 +396,7 @@ export default function BookPage() {
                 <div>
                   <label htmlFor="address" className="block font-poppins font-semibold text-navy text-sm mb-2">Complete Address</label>
                   <input id="address" name="address" type="text" required
-                    placeholder="e.g. Purok 3, Brgy. Alegria, Alabel"
+                    placeholder="e.g. Purok 3, Brgy. Lagao, General Santos City"
                     value={formData.address} onChange={handleChange}
                     className="w-full border border-sky-200 rounded-xl px-4 py-3 text-navy focus:outline-none focus:ring-2 focus:ring-primary bg-white" />
                 </div>

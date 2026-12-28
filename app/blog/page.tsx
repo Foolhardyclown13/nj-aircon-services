@@ -4,9 +4,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Aircon Tips & Guides | NJ Aircon Services Blog",
+  title: "Aircon Tips & Guides for General Santos City Homes | NJ Aircon Services",
   description:
-    "Helpful tips about aircon cleaning, maintenance, and common problems for homeowners in Alabel, General Santos City, and Sarangani Province.",
+    "Helpful tips about aircon cleaning, maintenance, and common problems for homeowners in General Santos City and nearby areas.",
   alternates: { canonical: "https://njairconservices.com/blog" },
 };
 
@@ -15,7 +15,7 @@ const POSTS = [
     slug: "does-your-aircon-need-gas-top-up-philippines",
     title: "Does Your Aircon Need a Gas Top-Up? Here's the Truth",
     excerpt:
-      "Wondering if your aircon needs a gas top-up in the Philippines? Here's when you actually need it, when you don't, and how much it costs in Sarangani Province.",
+      "Wondering if your aircon needs a gas top-up in the Philippines? Here's when you actually need it, when you don't, and how much it costs in General Santos City.",
     date: "April 24, 2026",
     readTime: "7 min read",
     category: "Maintenance Tips",
@@ -42,8 +42,8 @@ export default function BlogPage() {
             Aircon Tips &amp; Guides
           </h1>
           <p className="text-gray-500 text-lg max-w-2xl mx-auto">
-            Helpful advice for homeowners in Sarangani Province and General
-            Santos City — keep your aircon running cold and efficient.
+            Helpful advice for homeowners in General Santos City and
+            nearby areas — keep your aircon running cold and efficient.
           </p>
         </div>
       </section>

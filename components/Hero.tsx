@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/ac-cleaning-1.jpg"
-          alt="Professional aircon cleaning service in General Santos City and Alabel"
+          alt="Professional aircon cleaning service in General Santos City"
           fill
           priority
           className="object-cover"
@@ -20,18 +20,18 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 max-w-4xl mx-auto px-4 py-16 text-center text-white">
         <span className="inline-block bg-primary/20 border border-primary/40 text-primary-foreground text-sm font-semibold px-4 py-1.5 rounded-full mb-6 text-sky-300">
-          Serving Alabel, GenSan, Malapatan &amp; Polomolok
+          Serving GenSan, Alabel, Malapatan &amp; Polomolok
         </span>
 
         <h1 className="font-poppins font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight mb-6">
           Professional Aircon Cleaning in{" "}
-          <span className="text-primary">Alabel &amp; General Santos City</span>
+          <span className="text-primary">General Santos City</span>
         </h1>
 
         <p className="text-gray-200 text-lg sm:text-xl max-w-2xl mx-auto mb-10">
           Keep your aircon running cold and efficient. Affordable rates,
           experienced technicians, and same-day service available — right here
-          in Sarangani Province.
+          in GenSan.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

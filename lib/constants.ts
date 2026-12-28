@@ -3,13 +3,13 @@ export const BUSINESS = {
   phone: "0938-503-2512",
   facebookUrl: "https://www.facebook.com/CoolTechApplianceServices", // TODO: Update when page name changes
   facebookMessengerUrl: "https://m.me/CoolTechApplianceServices", // TODO: Update when page name changes
-  address: "Alabel, Sarangani Province, Philippines",
+  serviceArea: "General Santos City & nearby areas",
   email: "", // Optional: add your email address
 };
 
 export const SERVICE_AREAS = [
-  { name: "Alabel", note: "Our home base in Sarangani Province" },
   { name: "General Santos City", note: "Full coverage across GenSan" },
+  { name: "Alabel", note: "Serving Alabel, Sarangani Province" },
   { name: "Malapatan", note: "Serving Malapatan and nearby barangays" },
   { name: "Polomolok", note: "Available in Polomolok, South Cotabato" },
 ];

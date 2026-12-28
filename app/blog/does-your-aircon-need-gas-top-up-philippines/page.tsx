@@ -8,7 +8,7 @@ import { BUSINESS } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Aircon Gas Top-Up Philippines: Do You Really Need One? | NJ Aircon Services",
   description:
-    "Is your aircon not cooling? Before spending on a gas top-up, read this. We explain real signs of low refrigerant vs. a dirty unit — and the correct recharge process in General Santos City and Sarangani Province.",
+    "Is your aircon not cooling? Before spending on a gas top-up, read this. We explain real signs of low refrigerant vs. a dirty unit — and the correct recharge process in General Santos City.",
   keywords: [
     "aircon gas top up Philippines",
     "aircon freon recharge Philippines",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Aircon Gas Top-Up Philippines: Do You Really Need One? | NJ Aircon Services",
     description:
-      "Is your aircon not cooling? Before spending on a gas top-up, read this. We explain real signs of low refrigerant vs. a dirty unit — and the correct recharge process in General Santos City and Sarangani Province.",
+      "Is your aircon not cooling? Before spending on a gas top-up, read this. We explain real signs of low refrigerant vs. a dirty unit — and the correct recharge process in General Santos City.",
     url: "https://njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
     type: "article",
     siteName: "NJ Aircon Services",
@@ -51,12 +51,6 @@ const blogPostingSchema = {
   publisher: {
     "@type": "LocalBusiness",
     name: "NJ Aircon Services",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Alabel",
-      addressRegion: "Sarangani Province",
-      addressCountry: "PH",
-    },
   },
   mainEntityOfPage: {
     "@type": "WebPage",
@@ -189,7 +183,7 @@ export default function BlogPostGasTopUp() {
             </p>
             <p className="leading-relaxed">
               Here&apos;s everything you need to know about aircon gas top-ups in
-              Sarangani Province and General Santos City.
+              General Santos City and Sarangani Province.
             </p>
 
             {/* What is aircon gas */}
@@ -269,7 +263,7 @@ export default function BlogPostGasTopUp() {
               <p className="leading-relaxed mb-4">
                 Many cooling problems are misdiagnosed as needing a gas top-up when
                 the real cause is something else entirely. In our experience servicing
-                units across Sarangani Province and General Santos City, the majority
+                units across General Santos City and Sarangani Province, the majority
                 of aircons we&apos;re called out for &ldquo;no cooling&rdquo; turn out to need
                 cleaning, not refrigerant.
               </p>
@@ -480,12 +474,12 @@ export default function BlogPostGasTopUp() {
             {/* CTA */}
             <div className="bg-navy rounded-2xl p-8 text-white text-center">
               <h3 className="font-poppins font-bold text-xl mb-3">
-                Book an Aircon Cleaning in Alabel or General Santos City
+                Book an Aircon Cleaning in General Santos City
               </h3>
               <p className="text-gray-300 text-sm mb-6">
                 If your aircon isn&apos;t cooling the way it should — and you want to know
                 if it&apos;s a refrigerant issue, a cleaning issue, or something else — we
-                serve Alabel, General Santos City, Malapatan, and Polomolok. Same-day
+                serve General Santos City, Alabel, Malapatan, and Polomolok. Same-day
                 service available when slots are open. If you&apos;re in General Santos City
                 or Sarangani Province and need an aircon gas top-up check, our team is
                 ready to help. You can also{" "}

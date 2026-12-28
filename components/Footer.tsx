@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { BUSINESS, SERVICE_AREAS, SERVICE_CATEGORIES, REPAIR } from "@/lib/constants";
 
+const FOOTER_AREAS = SERVICE_AREAS.filter((area) => area.name !== "Alabel");
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -24,8 +26,8 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Professional aircon cleaning and maintenance in Alabel, General
-              Santos City, and surrounding areas.
+              Professional aircon cleaning and repair in General Santos City and
+              surrounding areas.
             </p>
           </div>
 
@@ -60,7 +62,7 @@ export default function Footer() {
               Service Areas
             </h4>
             <ul className="flex flex-col gap-2">
-              {SERVICE_AREAS.map((area) => (
+              {FOOTER_AREAS.map((area) => (
                 <li key={area.name} className="text-gray-400 text-sm">
                   {area.name}
                 </li>
@@ -86,9 +88,9 @@ export default function Footer() {
               >
                 💬 Facebook Page
               </a>
-              <address className="not-italic text-gray-400 text-sm">
-                📍 {BUSINESS.address}
-              </address>
+              <p className="text-gray-400 text-sm">
+                📍 {BUSINESS.serviceArea}
+              </p>
             </div>
           </div>
         </div>
@@ -98,7 +100,7 @@ export default function Footer() {
             © {currentYear} {BUSINESS.name}. All rights reserved.
           </p>
           <p className="text-gray-600 text-xs text-center sm:text-right">
-            Aircon Cleaning · Alabel, Sarangani Province, Philippines
+            Aircon Cleaning &amp; Repair · Serving General Santos City
           </p>
         </div>
       </div>

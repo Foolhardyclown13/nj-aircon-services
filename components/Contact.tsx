@@ -49,7 +49,7 @@ export default function Contact() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-14">
           <h2 className="font-poppins font-extrabold text-3xl sm:text-4xl text-navy mb-4">
-            Book Your Aircon Cleaning in Alabel or GenSan Today
+            Book Your Aircon Cleaning in General Santos City Today
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">
             Fill out the form below and we&apos;ll get back to you ASAP. Or
@@ -127,7 +127,7 @@ export default function Contact() {
                     name="message"
                     required
                     rows={4}
-                    placeholder="Hi, I'd like to book an aircon cleaning for my 1HP unit in Alabel..."
+                    placeholder="Hi, I'd like to book an aircon cleaning for my 1HP unit in GenSan..."
                     value={formData.message}
                     onChange={handleChange}
                     className="w-full border border-sky-200 rounded-xl px-4 py-3 text-navy focus:outline-none focus:ring-2 focus:ring-primary bg-white resize-none"
@@ -224,10 +224,10 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sky-300 text-xs font-semibold uppercase tracking-wide mb-0.5">
-                      Based in
+                      Service Area
                     </p>
                     <p className="text-white font-poppins font-bold text-lg">
-                      {BUSINESS.address}
+                      {BUSINESS.serviceArea}
                     </p>
                   </div>
                 </div>
