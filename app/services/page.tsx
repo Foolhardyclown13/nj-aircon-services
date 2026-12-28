@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: "Aircon Cleaning Services & Pricing | NJ Aircon Services",
   description:
     "Window Type and Split Type inverter aircon cleaning in Alabel, General Santos City, Malapatan, and Polomolok. Transparent pricing by HP — no hidden charges.",
+  alternates: { canonical: "https://njairconservices.com/services" },
 };
 
 export default function ServicesPage() {
