@@ -18,18 +18,18 @@ export const metadata: Metadata = {
     "aircon gas top up General Santos",
   ],
   alternates: {
-    canonical: "https://njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
+    canonical: "https://www.njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
   },
   openGraph: {
     title: "Aircon Gas Top-Up Philippines: Do You Really Need One? | NJ Aircon Services",
     description:
       "Is your aircon not cooling? Before spending on a gas top-up, read this. We explain real signs of low refrigerant vs. a dirty unit — and the correct recharge process in General Santos City and Sarangani Province.",
-    url: "https://njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
+    url: "https://www.njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
     type: "article",
     siteName: "NJ Aircon Services",
     images: [
       {
-        url: "https://njairconservices.com/images/blog-gas-top-up.jpg",
+        url: "https://www.njairconservices.com/images/blog-gas-top-up.jpg",
         width: 1200,
         height: 630,
         alt: "NJ Aircon Services technician performing refrigerant pressure check on Koppel inverter unit in Alabel, Sarangani Province",
@@ -44,10 +44,10 @@ const blogPostingSchema = {
   headline: "Aircon Gas Top-Up Philippines: Do You Really Need One?",
   description:
     "Learn the real signs of low refrigerant vs. dirty aircon units, the correct recharge process, and gas top-up prices in the Philippines.",
-  image: "https://njairconservices.com/images/blog-gas-top-up.jpg",
+  image: "https://www.njairconservices.com/images/blog-gas-top-up.jpg",
   datePublished: "2026-04-24",
   dateModified: "2026-12-29",
-  author: { "@type": "Organization", name: "NJ Aircon Services", url: "https://njairconservices.com" },
+  author: { "@type": "Organization", name: "NJ Aircon Services", url: "https://www.njairconservices.com" },
   publisher: {
     "@type": "LocalBusiness",
     name: "NJ Aircon Services",
@@ -60,7 +60,7 @@ const blogPostingSchema = {
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
+    "@id": "https://www.njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines",
   },
   keywords:
     "aircon gas top up Philippines, aircon freon recharge Philippines, aircon not cold after cleaning, aircon refrigerant Sarangani, aircon gas top up General Santos",
@@ -117,9 +117,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://njairconservices.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://njairconservices.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Aircon Gas Top-Up Philippines", item: "https://njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.njairconservices.com" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.njairconservices.com/blog" },
+    { "@type": "ListItem", position: 3, name: "Aircon Gas Top-Up Philippines", item: "https://www.njairconservices.com/blog/does-your-aircon-need-gas-top-up-philippines" },
   ],
 };
 
