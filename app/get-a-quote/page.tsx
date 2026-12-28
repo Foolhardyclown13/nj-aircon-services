@@ -515,7 +515,7 @@ export default function GetAQuotePage() {
                       ))}
                     </select>
                   </div>
-                  <p className="text-gray-400 text-xs mt-1.5">Available 9 AM – 4 PM · Lunch break 12 PM – 1 PM</p>
+                  <p className="text-gray-400 text-xs mt-1.5">Open {BUSINESS.hours} · Lunch break 12 PM – 1 PM</p>
                 </div>
 
                 <div>

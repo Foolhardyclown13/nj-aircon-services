@@ -66,7 +66,7 @@ const jsonLd = {
   image: "https://njairconservices.com/images/logo.png",
   description:
     "Professional window type and split type aircon cleaning services in General Santos City, Alabel, Malapatan, and Polomolok.",
-  openingHours: "Mo-Sa 08:00-18:00",
+  openingHours: BUSINESS.openingHoursSchema,
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Aircon Cleaning Services",

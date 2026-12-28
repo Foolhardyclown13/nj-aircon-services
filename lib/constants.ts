@@ -3,6 +3,8 @@ export const BUSINESS = {
   phone: "0938-503-2512",
   facebookUrl: "https://www.facebook.com/CoolTechApplianceServices", // TODO: Update when page name changes
   facebookMessengerUrl: "https://m.me/CoolTechApplianceServices", // TODO: Update when page name changes
+  hours: "9 AM – 5 PM",
+  openingHoursSchema: "Mo-Sa 09:00-17:00", // Format Google reads
   serviceArea: "General Santos City & nearby areas",
   email: "", // Optional: add your email address
 };

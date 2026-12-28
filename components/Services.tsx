@@ -62,6 +62,9 @@ export default function Services() {
         </div>
 
         {/* Photo gallery */}
+        <h2 className="font-poppins font-extrabold text-2xl sm:text-3xl text-navy text-center mb-8">
+          Our Team at Work
+        </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { src: "/images/ac-cleaning-1.jpg", alt: "Aircon cleaning service by NJ Aircon Services, serving General Santos City" },
