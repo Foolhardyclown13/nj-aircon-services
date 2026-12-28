@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "About Us | NJ Aircon Services — Alabel, Sarangani Province",
   description:
     "Learn about NJ Aircon Services — your trusted local aircon cleaning experts in Alabel, General Santos City, Malapatan, and Polomolok, Sarangani Province.",
-  alternates: { canonical: "https://www.njairconservices.com/about" },
+  alternates: { canonical: "https://njairconservices.com/about" },
 };
 
 export default function AboutPage() {

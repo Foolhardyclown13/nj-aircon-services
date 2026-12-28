@@ -5,7 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { BUSINESS, REPAIR, SERVICE_AREAS } from "@/lib/constants";
 
-const PAGE_URL = "https://www.njairconservices.com/aircon-repair";
+const PAGE_URL = "https://njairconservices.com/aircon-repair";
 const TITLE = "Aircon Repair in Alabel & General Santos City | NJ Aircon Services";
 const DESCRIPTION = `Aircon not cooling, leaking, or not turning on? Book an aircon check-up for ₱${REPAIR.checkUpFee} in Alabel, General Santos City, Malapatan, and Polomolok.`;
 

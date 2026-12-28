@@ -17,18 +17,18 @@ export const metadata: Metadata = {
     "aircon cleaning price Alabel",
   ],
   alternates: {
-    canonical: "https://www.njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
+    canonical: "https://njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
   },
   openGraph: {
     title: "Window Type vs Split Type Aircon Cleaning | NJ Aircon Services",
     description:
       "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers and how much it costs in Sarangani Province.",
-    url: "https://www.njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
+    url: "https://njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
     type: "article",
     siteName: "NJ Aircon Services",
     images: [
       {
-        url: "https://www.njairconservices.com/images/blog-regular-vs-deep.jpg",
+        url: "https://njairconservices.com/images/blog-regular-vs-deep.jpg",
         width: 1200,
         height: 630,
         alt: "NJ Aircon Services technicians performing aircon service in Alabel Sarangani Province",
@@ -42,18 +42,18 @@ const blogPostingSchema = {
   "@type": "BlogPosting",
   "headline": "Window Type vs Split Type Aircon Cleaning in the Philippines: What's the Difference?",
   "description": "A clear breakdown of Window Type and Split Type aircon cleaning services in Sarangani Province — what each covers, how long it takes, and pricing.",
-  "image": "https://www.njairconservices.com/images/blog-regular-vs-deep.jpg",
+  "image": "https://njairconservices.com/images/blog-regular-vs-deep.jpg",
   "datePublished": "2026-04-19",
   "dateModified": "2026-12-29",
   "author": { "@type": "Organization", "name": "NJ Aircon Services" },
   "publisher": {
     "@type": "Organization",
     "name": "NJ Aircon Services",
-    "logo": { "@type": "ImageObject", "url": "https://www.njairconservices.com/images/logo.png" },
+    "logo": { "@type": "ImageObject", "url": "https://njairconservices.com/images/logo.png" },
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://www.njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
+    "@id": "https://njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
   },
   "keywords": "window type aircon cleaning Philippines, split type aircon cleaning Philippines, aircon cleaning Sarangani, aircon cleaning General Santos City",
 };

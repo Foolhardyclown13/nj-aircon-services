@@ -18,7 +18,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.njairconservices.com"),
+  metadataBase: new URL("https://njairconservices.com"),
   title: "Aircon Cleaning in Alabel & General Santos City | NJ Aircon Services",
   description:
     "Professional aircon cleaning and maintenance in Alabel, General Santos City, Malapatan, and Polomolok. NJ Aircon Services — affordable rates, experienced technicians in Sarangani Province.",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "aircon service Sarangani Province",
   ],
   alternates: {
-    canonical: "https://www.njairconservices.com/",
+    canonical: "https://njairconservices.com/",
   },
   openGraph: {
     title:
@@ -57,7 +57,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: BUSINESS.name,
-  url: "https://www.njairconservices.com/",
+  url: "https://njairconservices.com/",
   telephone: "+639385032512",
   address: {
     "@type": "PostalAddress",
@@ -67,7 +67,7 @@ const jsonLd = {
   },
   areaServed: [...SERVICE_AREAS.map((area) => area.name), "Sarangani Province", "South Cotabato"],
   priceRange: "₱₱",
-  image: "https://www.njairconservices.com/images/logo.png",
+  image: "https://njairconservices.com/images/logo.png",
   description:
     "Professional window type and split type aircon cleaning services in Alabel, General Santos City, Malapatan, and Polomolok.",
   openingHours: "Mo-Sa 08:00-18:00",

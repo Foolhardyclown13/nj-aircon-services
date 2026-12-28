@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Aircon Tips & Guides | NJ Aircon Services Blog",
   description:
     "Helpful tips about aircon cleaning, maintenance, and common problems for homeowners in Alabel, General Santos City, and Sarangani Province.",
-  alternates: { canonical: "https://www.njairconservices.com/blog" },
+  alternates: { canonical: "https://njairconservices.com/blog" },
 };
 
 const POSTS = [
