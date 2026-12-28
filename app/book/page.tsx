@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { BUSINESS, SERVICE_CATEGORIES, SERVICE_AREAS, BOOKING_ADD_ONS } from "@/lib/constants";
+import { BUSINESS, SERVICE_CATEGORIES, SERVICE_AREAS, SERVICE_INCLUDES, BOOKING_NOTES } from "@/lib/constants";
 
 const TIME_SLOTS = [
   { value: "09:00", label: "9:00 AM" },
@@ -30,7 +30,6 @@ type FormData = {
   area: string;
   address: string;
   selectedServices: SelectedServices;
-  addOns: string[];
   preferredDate: string;
   preferredTime: string;
   message: string;
@@ -60,9 +59,8 @@ function buildCalendarUrl(data: FormData) {
   const serviceShort = lines
     .map((l) => `${l.catName.split(" ").slice(0, 2).join(" ")} ×${l.units}`)
     .join(", ");
-  const addOnText = data.addOns.length > 0 ? ` + ${data.addOns.join(", ")}` : "";
   const title = encodeURIComponent(
-    `Aircon Cleaning – ${serviceShort}${addOnText} | NJ Aircon Services`
+    `Aircon Cleaning – ${serviceShort} | NJ Aircon Services`
   );
 
   const serviceDetails = lines
@@ -73,16 +71,13 @@ function buildCalendarUrl(data: FormData) {
     [
       `📋 SERVICE BREAKDOWN`,
       serviceDetails,
-      data.addOns.length > 0 ? `Add-ons: ${data.addOns.join(", ")}` : "",
       `Total Units: ${totalUnits}`,
       `Est. Duration: ~${
         durationMins >= 60
           ? `${Math.floor(durationMins / 60)}h${durationMins % 60 > 0 ? ` ${durationMins % 60}m` : ""}`
           : `${durationMins} mins`
       }`,
-      `Base Price: ₱${totalPrice.toLocaleString()}${
-        data.addOns.length > 0 ? " (add-ons quoted on assessment)" : ""
-      }`,
+      `Base Price: ₱${totalPrice.toLocaleString()}`,
       ``,
       `📍 LOCATION`,
       data.address ? `Address: ${data.address}` : "",
@@ -135,7 +130,6 @@ const EMPTY_FORM: FormData = {
   area: "",
   address: "",
   selectedServices: {},
-  addOns: [],
   preferredDate: "",
   preferredTime: "",
   message: "",
@@ -151,15 +145,6 @@ export default function BookPage() {
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
-  };
-
-  const handleCheckbox = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setFormData((prev) => ({
-      ...prev,
-      addOns: e.target.checked
-        ? [...prev.addOns, e.target.value]
-        : prev.addOns.filter((v) => v !== e.target.value),
-    }));
   };
 
   const toggleService = (catName: string) => {
@@ -231,7 +216,6 @@ export default function BookPage() {
           area: formData.area,
           address: formData.address,
           services: servicesText,
-          addOns: formData.addOns.length > 0 ? formData.addOns.join(", ") : "None",
           totalUnits: String(totalUnits),
           estimatedBasePrice: `₱${totalPrice.toLocaleString()}`,
           preferredDate: formData.preferredDate || "Not specified",
@@ -312,15 +296,6 @@ export default function BookPage() {
                     ))}
                   </div>
 
-                  {submittedData.addOns.length > 0 && (
-                    <div className="flex justify-between pt-1">
-                      <span className="text-gray-500">Add-ons</span>
-                      <span className="font-semibold text-navy text-right max-w-[60%]">
-                        {submittedData.addOns.join(", ")}
-                      </span>
-                    </div>
-                  )}
-
                   <div className="flex justify-between">
                     <span className="text-gray-500">Total Units</span>
                     <span className="font-semibold text-navy">{submittedTotalUnits}</span>
@@ -362,9 +337,6 @@ export default function BookPage() {
                       <span className="font-poppins font-extrabold text-primary text-lg">
                         ₱{submittedTotalPrice.toLocaleString()}
                       </span>
-                      {submittedData.addOns.length > 0 && (
-                        <p className="text-gray-400 text-xs">+ add-ons quoted on assessment</p>
-                      )}
                     </div>
                   </div>
                 </div>
@@ -526,29 +498,20 @@ export default function BookPage() {
                   </p>
                 </div>
 
-                {/* Add-ons */}
-                <div>
-                  <p className="font-poppins font-semibold text-navy text-sm mb-3">
-                    Add-On Services <span className="text-gray-400 font-normal">(optional)</span>
-                  </p>
-                  <div className="flex flex-col gap-3">
-                    {BOOKING_ADD_ONS.map((addon) => (
-                      <label key={addon.name} className="flex items-start gap-3 bg-white border border-sky-200 rounded-xl px-4 py-3 cursor-pointer hover:border-primary transition-colors">
-                        <input
-                          type="checkbox"
-                          value={addon.name}
-                          checked={formData.addOns.includes(addon.name)}
-                          onChange={handleCheckbox}
-                          className="mt-0.5 accent-primary w-4 h-4 shrink-0"
-                        />
-                        <div>
-                          <p className="font-semibold text-navy text-sm">{addon.icon} {addon.name}</p>
-                          <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">{addon.description}</p>
-                        </div>
-                      </label>
+                {/* What's included and booking notes */}
+                <div className="bg-white border border-sky-200 rounded-xl px-4 py-4">
+                  <h3 className="font-poppins font-semibold text-navy text-sm mb-2">Service includes</h3>
+                  <ul className="list-disc pl-5 flex flex-col gap-1.5 text-gray-600 text-sm leading-relaxed">
+                    {SERVICE_INCLUDES.map((item) => (
+                      <li key={item}>{item}</li>
                     ))}
-                  </div>
-                  <p className="text-gray-400 text-xs mt-2">* Add-on prices are quoted on assessment.</p>
+                  </ul>
+                  <h3 className="font-poppins font-semibold text-navy text-sm mt-4 mb-2">Notes</h3>
+                  <ul className="list-disc pl-5 flex flex-col gap-1.5 text-gray-600 text-sm leading-relaxed">
+                    {BOOKING_NOTES.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
                 </div>
 
                 <div>
@@ -618,7 +581,7 @@ export default function BookPage() {
                   </div>
                 ))}
               </div>
-              <p className="text-gray-400 text-xs mt-3">* Per unit. Add-ons quoted on assessment.</p>
+              <p className="text-gray-400 text-xs mt-3">* Per unit.</p>
             </div>
 
             {/* Large job callout */}

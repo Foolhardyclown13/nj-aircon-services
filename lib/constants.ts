@@ -74,10 +74,18 @@ export const ADD_ONS = [
   },
 ];
 
-// Add-ons customers can select on the booking page
-export const BOOKING_ADD_ONS = ADD_ONS.filter(
-  (addon) => addon.name !== "Preventive Maintenance"
-);
+// Shown on the booking page
+export const SERVICE_INCLUDES = [
+  "Pressure washing of the unit",
+  "Condenser and filter cleaning",
+  "Cooling coils and fan inspection",
+];
+
+export const BOOKING_NOTES = [
+  "₱250 due if canceled while technician is on-site.",
+  "+₱150 for unit located above 10ft/3m",
+  "Materials, repairs, and freon not included",
+];
 
 export const WHY_CHOOSE_US = [
   {
