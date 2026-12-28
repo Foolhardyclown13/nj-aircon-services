@@ -67,7 +67,7 @@ const faqSchema = {
       "name": "What is the difference between Window Type and Split Type aircon cleaning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Window Type aircon cleaning starts at ₱650 per unit and covers filter cleaning, coil rinse, fan blade cleaning, and drain line check. Split Type cleaning costs ₱1,325 per unit and involves more components — indoor and outdoor unit cleaning, blower wheel cleaning, and full reassembly — due to the more complex design of split type units.",
+        "text": "Window Type aircon cleaning starts at ₱650 per unit and covers filter cleaning, coil rinse, fan blade cleaning, and drain line check. Split Type cleaning starts at ₱925 per unit and involves more components — indoor and outdoor unit cleaning, blower wheel cleaning, and full reassembly — due to the more complex design of split type units.",
       },
     },
     {
@@ -75,7 +75,7 @@ const faqSchema = {
       "name": "How much does aircon cleaning cost in General Santos City?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NJ Aircon Services charges from ₱650 per unit for Window Type aircon cleaning and ₱1,325 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
+        "text": "NJ Aircon Services charges from ₱650 per unit for Window Type aircon cleaning and from ₱925 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
       },
     },
   ],
@@ -171,12 +171,12 @@ export default function BlogPostRegularVsDeep() {
             {/* Split Type */}
             <div>
               <h2 className="font-poppins font-extrabold text-2xl text-navy mb-4">
-                Split Type Aircon Cleaning — ₱1,325 per unit
+                Split Type Aircon Cleaning — From ₱925 per unit
               </h2>
               <div className="bg-light-blue rounded-xl p-4 flex flex-wrap gap-6 mb-4 text-sm">
                 <span><strong className="text-navy">Unit type:</strong> Two-piece indoor/outdoor units</span>
                 <span><strong className="text-navy">Time:</strong> ~2 hrs/unit</span>
-                <span><strong className="text-primary font-bold text-base">₱1,325</strong> <span className="text-gray-400">/ unit</span></span>
+                <span><strong className="text-primary font-bold text-base">From ₱925</strong> <span className="text-gray-400">/ unit</span></span>
               </div>
               <div className="space-y-4 leading-relaxed">
                 <p>
@@ -242,7 +242,7 @@ export default function BlogPostRegularVsDeep() {
                       { label: "Outdoor unit",            wt: "N/A",     st: "Inspection + rinse" },
                       { label: "Full reassembly",         wt: false,     st: true },
                       { label: "Time per unit",           wt: "45 min",  st: "~2 hrs" },
-                      { label: "Price per unit",          wt: "From ₱650",    st: "₱1,325" },
+                      { label: "Price per unit",          wt: "From ₱650",    st: "From ₱925" },
                     ].map((row, i) => (
                       <tr key={row.label} className={i % 2 === 0 ? "bg-light-blue" : "bg-white"}>
                         <td className="px-4 py-3 font-semibold text-navy">{row.label}</td>
@@ -268,11 +268,11 @@ export default function BlogPostRegularVsDeep() {
                 {[
                   {
                     q: "What is the difference between Window Type and Split Type aircon cleaning?",
-                    a: "Window Type cleaning (from ₱650) covers filter, coil rinse, fan blades, and drain check — standard for single-piece window units. Split Type cleaning (₱1,325) takes longer and includes blower wheel cleaning, full indoor unit disassembly, and outdoor unit rinse due to the more complex two-piece design.",
+                    a: "Window Type cleaning (from ₱650) covers filter, coil rinse, fan blades, and drain check — standard for single-piece window units. Split Type cleaning (from ₱925) takes longer and includes blower wheel cleaning, full indoor unit disassembly, and outdoor unit rinse due to the more complex two-piece design.",
                   },
                   {
                     q: "How much does aircon cleaning cost in General Santos City?",
-                    a: "NJ Aircon Services charges from ₱650 per unit for Window Type and ₱1,325 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
+                    a: "NJ Aircon Services charges from ₱650 per unit for Window Type and from ₱925 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
                   },
                 ].map((faq) => (
                   <div key={faq.q} className="border border-sky-100 rounded-xl overflow-hidden">

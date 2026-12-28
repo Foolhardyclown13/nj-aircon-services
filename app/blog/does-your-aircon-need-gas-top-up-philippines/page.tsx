@@ -429,7 +429,11 @@ export default function BlogPostGasTopUp() {
               </ul>
               <p className="leading-relaxed text-sm text-gray-600">
                 Not every unit that&apos;s &ldquo;not cold&rdquo; needs gas. Please note that
-                freon, materials, and repairs are not included in our cleaning prices.
+                freon, materials, and repairs are not included in our cleaning prices. If your
+                unit still isn&apos;t cooling, book an{" "}
+                <Link href="/aircon-repair" className="text-primary hover:underline font-semibold">
+                  aircon check-up
+                </Link>.
               </p>
             </div>
 

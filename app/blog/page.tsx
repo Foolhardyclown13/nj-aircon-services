@@ -23,7 +23,7 @@ const POSTS = [
     slug: "regular-clean-vs-deep-clean-vs-preventive-maintenance",
     title: "Window Type vs Split Type Aircon Cleaning: What's the Difference?",
     excerpt:
-      "Not sure which aircon cleaning service you need? Here's the difference between Window Type (from ₱650) and Split Type (₱1,325) cleaning — what's included, how long it takes, and why the prices differ.",
+      "Not sure which aircon cleaning service you need? Here's the difference between Window Type (from ₱650) and Split Type (from ₱925) cleaning — what's included, how long it takes, and why the prices differ.",
     date: "April 18, 2026",
     readTime: "6 min read",
     category: "Maintenance Tips",

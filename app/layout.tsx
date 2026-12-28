@@ -74,9 +74,12 @@ const jsonLd = {
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Aircon Cleaning Services",
-    itemListElement: SERVICE_CATEGORIES.map((service) => ({
+    itemListElement: [
+      ...SERVICE_CATEGORIES.map((service) => `${service.name} Aircon Cleaning`),
+      "Aircon Repair and Check-Up",
+    ].map((name) => ({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: `${service.name} Aircon Cleaning` },
+      itemOffered: { "@type": "Service", name },
     })),
   },
 };

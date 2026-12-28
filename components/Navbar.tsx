@@ -9,6 +9,7 @@ import { BUSINESS } from "@/lib/constants";
 const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
+  { label: "Repair", href: "/aircon-repair" },
   { label: "Book Now", href: "/book" },
   { label: "Get A Quote", href: "/get-a-quote" },
   { label: "Blog", href: "/blog" },
@@ -38,7 +39,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav links */}
-        <div className="hidden md:flex items-center gap-6">
+        <div className="hidden md:flex items-center gap-4 lg:gap-6">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}

@@ -16,12 +16,12 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
           {SERVICE_CATEGORIES.map((service, index) => (
             <div
               key={service.name}
               className={`rounded-2xl p-7 flex flex-col gap-4 shadow-md hover:shadow-xl transition-shadow ${
-                index === 2
+                index === SERVICE_CATEGORIES.length - 1
                   ? "bg-primary text-white"
                   : "bg-light-blue text-navy"
               }`}
@@ -29,14 +29,14 @@ export default function Services() {
               <div>
                 <h3
                   className={`font-poppins font-bold text-lg mb-1 ${
-                    index === 2 ? "text-white" : "text-navy"
+                    index === SERVICE_CATEGORIES.length - 1 ? "text-white" : "text-navy"
                   }`}
                 >
                   {service.name}
                 </h3>
                 <p
                   className={`text-xs ${
-                    index === 2 ? "text-sky-100" : "text-gray-500"
+                    index === SERVICE_CATEGORIES.length - 1 ? "text-sky-100" : "text-gray-500"
                   }`}
                 >
                   {service.duration}
@@ -44,7 +44,7 @@ export default function Services() {
               </div>
               <p
                 className={`text-sm leading-relaxed ${
-                  index === 2 ? "text-sky-50" : "text-gray-600"
+                  index === SERVICE_CATEGORIES.length - 1 ? "text-sky-50" : "text-gray-600"
                 }`}
               >
                 {service.description}
@@ -54,7 +54,7 @@ export default function Services() {
                 <PriceSelector
                   serviceName={service.name}
                   tiers={service.tiers}
-                  highlighted={index === 2}
+                  highlighted={index === SERVICE_CATEGORIES.length - 1}
                 />
               </div>
             </div>

@@ -23,6 +23,7 @@ export const SERVICE_CATEGORIES = [
     tiers: [
       { hp: "0.5 HP", price: 650 },
       { hp: "1 HP – 1.5 HP", price: 825 },
+      { hp: "Over 1.5 HP", price: 725 },
     ],
   },
   {
@@ -34,6 +35,15 @@ export const SERVICE_CATEGORIES = [
       { hp: "0.5 HP", price: 725 },
       { hp: "1 HP – 1.5 HP", price: 925 },
       { hp: "Over 1.5 HP", price: 1225 },
+    ],
+  },
+  {
+    name: "Split Type / Non-Inverter",
+    duration: "2 hrs/unit",
+    description:
+      "Full disassembly and thorough cleaning for standard split-type units — indoor and outdoor unit included.",
+    tiers: [
+      { hp: "1 HP – 2.5 HP", price: 925 },
     ],
   },
   {
@@ -71,6 +81,29 @@ export const BOOKING_NOTES = [
   "+₱150 for unit located above 10ft/3m",
   "Materials, repairs, and freon not included",
 ];
+
+// Shown on the aircon repair page
+export const REPAIR = {
+  checkUpFee: 250,
+  feeNotes: [
+    "Covers the aircon check-up and diagnosis",
+    "Repairs, materials, and freon are not included",
+    "We tell you the repair cost before any work starts",
+  ],
+  problems: [
+    { title: "Not Cooling", description: "The unit runs, but the room stays warm even at a low temperature setting." },
+    { title: "Water Leaking", description: "Water is dripping from the indoor unit or running down the wall." },
+    { title: "Not Turning On", description: "The unit doesn't respond, or it turns off by itself after a few minutes." },
+    { title: "Strange Noises", description: "You hear rattling, grinding, or buzzing that wasn't there before." },
+    { title: "Ice on the Unit", description: "Ice is forming on the coils or pipes. Turn the unit off and have it checked." },
+    { title: "Higher Electric Bill", description: "Your bill went up even though you use your aircon the same way." },
+  ],
+  steps: [
+    { title: "Contact us", description: "Call or message us with your location, aircon type, and what's wrong." },
+    { title: "We check the unit", description: "A technician visits, inspects your aircon, and finds the cause of the problem." },
+    { title: "You decide", description: "We explain what needs fixing and how much it costs before any repair work starts." },
+  ],
+};
 
 export const WHY_CHOOSE_US = [
   {

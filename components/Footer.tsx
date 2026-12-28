@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { BUSINESS, SERVICE_AREAS, SERVICE_CATEGORIES } from "@/lib/constants";
+import { BUSINESS, SERVICE_AREAS, SERVICE_CATEGORIES, REPAIR } from "@/lib/constants";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -43,6 +43,14 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/aircon-repair"
+                  className="text-gray-400 text-sm hover:text-primary transition-colors"
+                >
+                  Aircon Repair Check-Up — ₱{REPAIR.checkUpFee.toLocaleString()}
+                </a>
+              </li>
             </ul>
           </div>
 

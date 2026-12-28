@@ -34,7 +34,7 @@ export default function ServicesPage() {
       {/* Service cards */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {SERVICE_CATEGORIES.map((service) => (
               <div key={service.name} className="bg-light-blue rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col">
                 <div className="relative h-48">
