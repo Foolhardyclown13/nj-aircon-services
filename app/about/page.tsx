@@ -76,14 +76,13 @@ export default function AboutPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
             {[
-              { icon: "🤝", title: "Honesty", desc: "We give you a straight answer about what your aircon needs. No upselling, no unnecessary services." },
-              { icon: "⭐", title: "Quality", desc: "We don't consider a job done until your aircon is clean, reassembled properly, and cooling efficiently." },
-              { icon: "📍", title: "Local", desc: "We're from this community. When you call us, you're supporting a local family business — not a franchise." },
+              { title: "Honesty", desc: "We give you a straight answer about what your aircon needs. No upselling, no unnecessary services." },
+              { title: "Quality", desc: "We don't consider a job done until your aircon is clean, reassembled properly, and cooling efficiently." },
+              { title: "Local", desc: "We're from this community. When you call us, you're supporting a local family business — not a franchise." },
             ].map((v) => (
               <div key={v.title} className="bg-white/5 border border-white/10 rounded-2xl p-8 text-center">
-                <span className="text-5xl block mb-4">{v.icon}</span>
                 <h3 className="font-poppins font-bold text-white text-xl mb-3">{v.title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{v.desc}</p>
+                <p className="text-gray-300 text-sm leading-relaxed">{v.desc}</p>
               </div>
             ))}
           </div>
@@ -102,7 +101,7 @@ export default function AboutPage() {
           <div className="flex flex-wrap justify-center gap-4">
             {SERVICE_AREAS.map((area) => (
               <div key={area.name} className="bg-white border border-sky-100 rounded-full px-6 py-3 shadow-sm">
-                <span className="font-poppins font-semibold text-navy text-sm">📍 {area.name}</span>
+                <span className="font-poppins font-semibold text-navy text-sm">{area.name}</span>
               </div>
             ))}
           </div>
