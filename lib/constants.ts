@@ -110,24 +110,20 @@ export const WHY_CHOOSE_US = [
     title: "Experienced Technicians",
     description:
       "Our team is trained and experienced in servicing all major aircon brands — Samsung, LG, Carrier, Daikin, and more.",
-    icon: "👨‍🔧",
   },
   {
     title: "Affordable Prices",
     description:
       "We offer competitive rates without hidden charges. What you see on the price list is what you pay.",
-    icon: "💰",
   },
   {
     title: "Same-Day Service Available",
     description:
       "Need urgent aircon cleaning? We accommodate same-day bookings when slots are available.",
-    icon: "⚡",
   },
   {
     title: "Satisfaction Guaranteed",
     description:
       "We're not done until you're happy. Our work is backed by our commitment to quality service.",
-    icon: "✅",
   },
 ];
