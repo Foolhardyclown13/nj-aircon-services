@@ -69,17 +69,16 @@ export default function ServicesPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { icon: "🧽", title: "Filter Cleaning", desc: "Dust and debris removed from all filters" },
-              { icon: "❄️", title: "Coil Cleaning", desc: "Evaporator and condenser coils cleaned" },
-              { icon: "💧", title: "Drain Pan Check", desc: "Drain pan and lines cleared to prevent leaks" },
-              { icon: "🌡️", title: "Performance Check", desc: "Cooling efficiency tested after every service" },
-              { icon: "🔩", title: "Parts Inspection", desc: "All components checked for wear and damage" },
-              { icon: "✅", title: "Satisfaction Check", desc: "We confirm you're happy before we leave" },
+              { title: "Filter Cleaning", desc: "Dust and debris removed from all filters" },
+              { title: "Coil Cleaning", desc: "Evaporator and condenser coils cleaned" },
+              { title: "Drain Pan Check", desc: "Drain pan and lines cleared to prevent leaks" },
+              { title: "Performance Check", desc: "Cooling efficiency tested after every service" },
+              { title: "Parts Inspection", desc: "All components checked for wear and damage" },
+              { title: "Satisfaction Check", desc: "We confirm you're happy before we leave" },
             ].map((item) => (
               <div key={item.title} className="bg-white/5 border border-white/10 rounded-2xl p-6">
-                <span className="text-3xl block mb-3">{item.icon}</span>
                 <h3 className="font-poppins font-bold text-white mb-2">{item.title}</h3>
-                <p className="text-gray-400 text-sm">{item.desc}</p>
+                <p className="text-gray-300 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
