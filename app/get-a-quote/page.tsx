@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { BUSINESS, SERVICE_CATEGORIES, SERVICE_AREAS, ADD_ONS } from "@/lib/constants";
+import { BUSINESS, SERVICE_CATEGORIES, SERVICE_AREAS } from "@/lib/constants";
 
 const TIME_SLOTS = [
   { value: "09:00", label: "9:00 AM" },
@@ -28,7 +28,6 @@ type FormData = {
   area: string;
   address: string;
   selectedServices: SelectedServices;
-  addOns: string[];
   preferredDate: string;
   preferredTime: string;
   message: string;
@@ -58,9 +57,8 @@ function buildCalendarUrl(data: FormData) {
   const serviceShort = lines
     .map((l) => `${l.catName.split(" ").slice(0, 2).join(" ")} ×${l.units}`)
     .join(", ");
-  const addOnText = data.addOns.length > 0 ? ` + ${data.addOns.join(", ")}` : "";
   const title = encodeURIComponent(
-    `Aircon Cleaning Quote – ${serviceShort}${addOnText} | NJ Aircon Services`
+    `Aircon Cleaning Quote – ${serviceShort} | NJ Aircon Services`
   );
 
   const serviceDetails = lines
@@ -71,7 +69,6 @@ function buildCalendarUrl(data: FormData) {
     [
       `📋 SERVICE BREAKDOWN`,
       serviceDetails,
-      data.addOns.length > 0 ? `Add-ons: ${data.addOns.join(", ")}` : "",
       `Total Units: ${totalUnits}`,
       `Est. Duration: ~${
         durationMins >= 60
@@ -131,7 +128,6 @@ const EMPTY_FORM: FormData = {
   area: "",
   address: "",
   selectedServices: {},
-  addOns: [],
   preferredDate: "",
   preferredTime: "",
   message: "",
@@ -147,15 +143,6 @@ export default function GetAQuotePage() {
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
-  };
-
-  const handleCheckbox = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setFormData((prev) => ({
-      ...prev,
-      addOns: e.target.checked
-        ? [...prev.addOns, e.target.value]
-        : prev.addOns.filter((v) => v !== e.target.value),
-    }));
   };
 
   const toggleService = (catName: string) => {
@@ -227,7 +214,6 @@ export default function GetAQuotePage() {
           area: formData.area,
           address: formData.address,
           services: servicesText,
-          addOns: formData.addOns.length > 0 ? formData.addOns.join(", ") : "None",
           totalUnits: String(totalUnits),
           estimatedBasePrice: `₱${totalPrice.toLocaleString()} (pending inspection)`,
           preferredDate: formData.preferredDate || "Not specified",
@@ -309,15 +295,6 @@ export default function GetAQuotePage() {
                       </div>
                     ))}
                   </div>
-
-                  {submittedData.addOns.length > 0 && (
-                    <div className="flex justify-between pt-1">
-                      <span className="text-gray-500">Add-ons</span>
-                      <span className="font-semibold text-navy text-right max-w-[60%]">
-                        {submittedData.addOns.join(", ")}
-                      </span>
-                    </div>
-                  )}
 
                   <div className="flex justify-between">
                     <span className="text-gray-500">Total Units</span>
@@ -516,31 +493,6 @@ export default function GetAQuotePage() {
                   )}
                 </div>
 
-                {/* Add-ons */}
-                <div>
-                  <p className="font-poppins font-semibold text-navy text-sm mb-3">
-                    Add-On Services <span className="text-gray-400 font-normal">(optional)</span>
-                  </p>
-                  <div className="flex flex-col gap-3">
-                    {ADD_ONS.map((addon) => (
-                      <label key={addon.name} className="flex items-start gap-3 bg-white border border-sky-200 rounded-xl px-4 py-3 cursor-pointer hover:border-primary transition-colors">
-                        <input
-                          type="checkbox"
-                          value={addon.name}
-                          checked={formData.addOns.includes(addon.name)}
-                          onChange={handleCheckbox}
-                          className="mt-0.5 accent-primary w-4 h-4 shrink-0"
-                        />
-                        <div>
-                          <p className="font-semibold text-navy text-sm">{addon.icon} {addon.name}</p>
-                          <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">{addon.description}</p>
-                        </div>
-                      </label>
-                    ))}
-                  </div>
-                  <p className="text-gray-400 text-xs mt-2">* Add-on prices are quoted on assessment.</p>
-                </div>
-
                 <div>
                   <label className="block font-poppins font-semibold text-navy text-sm mb-2">
                     Preferred Schedule <span className="text-gray-400 font-normal">(optional)</span>
@@ -636,7 +588,7 @@ export default function GetAQuotePage() {
                   </div>
                 ))}
               </div>
-              <p className="text-gray-400 text-xs mt-3">* No hidden charges. Price is per unit. Add-ons quoted on assessment.</p>
+              <p className="text-gray-400 text-xs mt-3">* No hidden charges. Price is per unit.</p>
             </div>
           </div>
         </div>

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { BUSINESS, SERVICE_AREAS, SERVICE_CATEGORIES, ADD_ONS } from "@/lib/constants";
+import { BUSINESS, SERVICE_AREAS, SERVICE_CATEGORIES } from "@/lib/constants";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -40,19 +40,6 @@ export default function Footer() {
                     className="text-gray-400 text-sm hover:text-primary transition-colors"
                   >
                     {service.name} — ₱{service.tiers[0].price.toLocaleString()}{service.tiers.length > 1 ? "+" : ""}
-                  </a>
-                </li>
-              ))}
-              <li className="pt-1 border-t border-white/10 mt-1">
-                <span className="text-gray-500 text-xs uppercase tracking-wide font-semibold">Add-ons</span>
-              </li>
-              {ADD_ONS.map((addon) => (
-                <li key={addon.name}>
-                  <a
-                    href="/#services"
-                    className="text-gray-400 text-sm hover:text-primary transition-colors"
-                  >
-                    {addon.name}
                   </a>
                 </li>
               ))}

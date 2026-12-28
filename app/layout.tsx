@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
+import { BUSINESS, SERVICE_AREAS, SERVICE_CATEGORIES } from "@/lib/constants";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -69,16 +69,15 @@ const jsonLd = {
   priceRange: "₱₱",
   image: "https://njairconservices.com/images/logo.png",
   description:
-    "Professional aircon cleaning and preventive maintenance services in Alabel, General Santos City, Malapatan, and Polomolok.",
+    "Professional window type and split type aircon cleaning services in Alabel, General Santos City, Malapatan, and Polomolok.",
   openingHours: "Mo-Sa 08:00-18:00",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Aircon Cleaning Services",
-    itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Regular Aircon Clean" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Aircon Deep Clean" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Preventive Maintenance" } },
-    ],
+    itemListElement: SERVICE_CATEGORIES.map((service) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: `${service.name} Aircon Cleaning` },
+    })),
   },
 };
 

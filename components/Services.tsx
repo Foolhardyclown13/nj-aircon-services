@@ -65,9 +65,9 @@ export default function Services() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { src: "/images/ac-cleaning-1.jpg", alt: "Aircon cleaning service in Alabel Sarangani Province" },
-            { src: "/images/ac-cleaning-2.jpg", alt: "Deep clean aircon service in General Santos City" },
+            { src: "/images/ac-cleaning-2.jpg", alt: "Window type aircon cleaning in General Santos City" },
             { src: "/images/ac-cleaning-3.jpg", alt: "Professional aircon maintenance in Malapatan" },
-            { src: "/images/ac-cleaning-4.jpg", alt: "Aircon preventive maintenance in Polomolok" },
+            { src: "/images/ac-cleaning-4.jpg", alt: "Split type aircon outdoor unit cleaning in Polomolok" },
           ].map((photo) => (
             <div
               key={photo.src}

@@ -46,7 +46,7 @@ const blogPostingSchema = {
     "Learn the real signs of low refrigerant vs. dirty aircon units, the correct recharge process, and gas top-up prices in the Philippines.",
   image: "https://njairconservices.com/images/blog-gas-top-up.jpg",
   datePublished: "2026-04-24",
-  dateModified: "2026-04-24",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "NJ Aircon Services", url: "https://njairconservices.com" },
   publisher: {
     "@type": "LocalBusiness",
@@ -408,29 +408,28 @@ export default function BlogPostGasTopUp() {
               </p>
             </div>
 
-            {/* PM section */}
+            {/* Before you pay */}
             <div>
               <h2 className="font-poppins font-extrabold text-2xl text-navy mb-4">
-                How Our Preventive Maintenance Add-On Covers This
+                What to Expect Before Paying for a Gas Top-Up
               </h2>
               <p className="leading-relaxed mb-4">
-                At NJ Aircon Services, our{" "}
+                Start with a proper{" "}
                 <Link href="/services" className="text-primary hover:underline font-semibold">
-                  Preventive Maintenance
-                </Link>{" "}
-                add-on service includes a refrigerant pressure check as part of the full
-                inspection. This means:
+                  aircon cleaning
+                </Link>
+                . If the unit still isn&apos;t cold afterward, a responsible technician
+                should do the following before adding any gas:
               </p>
               <ul className="list-disc pl-6 space-y-2 text-gray-600 text-sm mb-4">
-                <li>We check your refrigerant level with a proper manifold gauge</li>
-                <li>If the pressure is correct, you don&apos;t need a top-up — and we&apos;ll tell you that honestly</li>
-                <li>If the pressure is low, we identify the cause before recommending a recharge</li>
-                <li>You get a complete picture of your unit&apos;s condition, not just a quick fix</li>
+                <li>Check the refrigerant level with a proper manifold gauge</li>
+                <li>Tell you honestly if the pressure is correct and no top-up is needed</li>
+                <li>Find the cause of low pressure before recommending a recharge</li>
+                <li>Give you a clear quote before starting the work</li>
               </ul>
               <p className="leading-relaxed text-sm text-gray-600">
-                This is the responsible way to handle refrigerant — not every unit
-                that&apos;s &ldquo;not cold&rdquo; needs gas, and we&apos;ll make sure you only pay for
-                what your unit actually needs.
+                Not every unit that&apos;s &ldquo;not cold&rdquo; needs gas. Please note that
+                freon, materials, and repairs are not included in our cleaning prices.
               </p>
             </div>
 
@@ -477,7 +476,7 @@ export default function BlogPostGasTopUp() {
             {/* CTA */}
             <div className="bg-navy rounded-2xl p-8 text-white text-center">
               <h3 className="font-poppins font-bold text-xl mb-3">
-                Book a Preventive Maintenance Check in Alabel or General Santos City
+                Book an Aircon Cleaning in Alabel or General Santos City
               </h3>
               <p className="text-gray-300 text-sm mb-6">
                 If your aircon isn&apos;t cooling the way it should — and you want to know

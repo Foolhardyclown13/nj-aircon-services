@@ -8,12 +8,12 @@ import { BUSINESS } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Window Type vs Split Type Aircon Cleaning in the Philippines | NJ Aircon Services",
   description:
-    "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers, when you need a deep clean add-on, and how much it costs in Sarangani Province.",
+    "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers, how long it takes, and how much it costs in Sarangani Province.",
   keywords: [
     "window type aircon cleaning Philippines",
     "split type aircon cleaning Philippines",
     "aircon cleaning services Sarangani",
-    "aircon deep clean add-on General Santos City",
+    "aircon cleaning General Santos City",
     "aircon cleaning price Alabel",
   ],
   alternates: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Window Type vs Split Type Aircon Cleaning | NJ Aircon Services",
     description:
-      "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers and when you need a deep clean add-on in Sarangani Province.",
+      "What's the difference between Window Type and Split Type aircon cleaning? Learn what each service covers and how much it costs in Sarangani Province.",
     url: "https://njairconservices.com/blog/regular-clean-vs-deep-clean-vs-preventive-maintenance",
     type: "article",
     siteName: "NJ Aircon Services",
@@ -41,10 +41,10 @@ const blogPostingSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Window Type vs Split Type Aircon Cleaning in the Philippines: What's the Difference?",
-  "description": "A clear breakdown of Window Type and Split Type aircon cleaning services in Sarangani Province — what each covers, pricing, and when to add a deep clean or preventive maintenance.",
+  "description": "A clear breakdown of Window Type and Split Type aircon cleaning services in Sarangani Province — what each covers, how long it takes, and pricing.",
   "image": "https://njairconservices.com/images/blog-regular-vs-deep.jpg",
   "datePublished": "2026-04-19",
-  "dateModified": "2026-04-19",
+  "dateModified": "2026-12-29",
   "author": { "@type": "Organization", "name": "NJ Aircon Services" },
   "publisher": {
     "@type": "Organization",
@@ -75,31 +75,7 @@ const faqSchema = {
       "name": "How much does aircon cleaning cost in General Santos City?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NJ Aircon Services charges from ₱650 per unit for Window Type aircon cleaning and ₱1,325 per unit for Split Type cleaning in General Santos City and Sarangani Province. Deep clean and preventive maintenance are available as add-ons for units that need extra attention.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "When do I need a deep clean add-on?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You need a deep clean add-on when your aircon has not been cleaned in over a year, has a persistent musty or bad smell, has visible mold on internal parts, or is still not cooling properly after a standard cleaning.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "What is preventive maintenance and when do I need it?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Preventive maintenance is an add-on service that includes a full inspection of electrical connections, refrigerant level, thermostat calibration, and performance testing. It is recommended for units 5 years or older, commercial units with heavy usage, or any unit showing signs of reduced performance.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "Can I get a deep clean and preventive maintenance on the same visit?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Both add-ons can be done in the same visit on top of your standard Window Type or Split Type cleaning. This is the most thorough option for older or heavily used units. Contact NJ Aircon Services at 0938-503-2512 to arrange this in Alabel or General Santos City.",
+        "text": "NJ Aircon Services charges from ₱650 per unit for Window Type aircon cleaning and ₱1,325 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
       },
     },
   ],
@@ -149,8 +125,8 @@ export default function BlogPostRegularVsDeep() {
             </p>
             <p className="leading-relaxed">
               If you&apos;re in Sarangani Province or General Santos City, here&apos;s a clear
-              breakdown of what each service covers, how much it costs, and when you
-              might need a deep clean or preventive maintenance added on top.
+              breakdown of what each service covers, how long it takes, and how much
+              it costs.
             </p>
 
             {/* Window Type */}
@@ -283,60 +259,6 @@ export default function BlogPostRegularVsDeep() {
               </div>
             </div>
 
-            {/* Add-ons */}
-            <div>
-              <h2 className="font-poppins font-extrabold text-2xl text-navy mb-4">
-                Add-On Services: Deep Clean &amp; Preventive Maintenance
-              </h2>
-              <p className="leading-relaxed mb-6">
-                Both Window Type and Split Type cleaning are standard maintenance
-                services. But some units need more than that — and that&apos;s where our
-                add-on services come in. These are charged on top of the base cleaning
-                price and are only recommended when the unit actually needs it.
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div className="bg-light-blue rounded-xl p-6 border border-sky-100">
-                  <span className="text-3xl block mb-3">🧪</span>
-                  <h3 className="font-poppins font-bold text-navy text-lg mb-2">
-                    Deep Clean / Chemical Wash
-                  </h3>
-                  <p className="text-gray-600 text-sm leading-relaxed mb-3">
-                    Full chemical treatment of all internal components — evaporator
-                    coil, blower wheel, and drain pan. Eliminates mold, bacteria,
-                    and heavy buildup that a standard cleaning can&apos;t fully remove.
-                  </p>
-                  <p className="font-poppins font-semibold text-navy text-sm">Recommended when:</p>
-                  <ul className="text-gray-600 text-sm mt-1 space-y-1">
-                    <li>✓ Unit hasn&apos;t been cleaned in over a year</li>
-                    <li>✓ Persistent musty or bad smell</li>
-                    <li>✓ Visible mold inside the unit</li>
-                    <li>✓ Still not cooling after standard clean</li>
-                  </ul>
-                </div>
-                <div className="bg-light-blue rounded-xl p-6 border border-sky-100">
-                  <span className="text-3xl block mb-3">🔧</span>
-                  <h3 className="font-poppins font-bold text-navy text-lg mb-2">
-                    Preventive Maintenance
-                  </h3>
-                  <p className="text-gray-600 text-sm leading-relaxed mb-3">
-                    Full inspection of electrical connections, refrigerant level,
-                    thermostat calibration, fan motor, and capacitor. Identifies
-                    developing problems before they cause a breakdown.
-                  </p>
-                  <p className="font-poppins font-semibold text-navy text-sm">Recommended when:</p>
-                  <ul className="text-gray-600 text-sm mt-1 space-y-1">
-                    <li>✓ Unit is 5 years old or more</li>
-                    <li>✓ Commercial unit with heavy daily use</li>
-                    <li>✓ Higher electricity bill without explanation</li>
-                    <li>✓ Unit making unusual sounds</li>
-                  </ul>
-                </div>
-              </div>
-              <p className="text-gray-500 text-sm mt-4">
-                * Add-on pricing is quoted on assessment. Contact us to find out what your unit needs before booking.
-              </p>
-            </div>
-
             {/* FAQ */}
             <div>
               <h2 className="font-poppins font-extrabold text-2xl text-navy mb-6">
@@ -350,19 +272,7 @@ export default function BlogPostRegularVsDeep() {
                   },
                   {
                     q: "How much does aircon cleaning cost in General Santos City?",
-                    a: "NJ Aircon Services charges from ₱650 per unit for Window Type and ₱1,325 per unit for Split Type cleaning in General Santos City and Sarangani Province. Deep clean and preventive maintenance are available as add-ons for units that need extra attention.",
-                  },
-                  {
-                    q: "When do I need a deep clean add-on?",
-                    a: "You need a deep clean when your aircon hasn't been cleaned in over a year, has a persistent musty smell, has visible mold inside, or is still not cooling properly after a standard clean. It's a chemical treatment on top of the standard service.",
-                  },
-                  {
-                    q: "What is preventive maintenance and when do I need it?",
-                    a: "Preventive maintenance is an add-on that includes a full inspection of electrical connections, refrigerant level, thermostat, and performance. It's recommended for units 5 years or older, commercial units, or any unit showing signs of reduced performance.",
-                  },
-                  {
-                    q: "Can I get a deep clean and preventive maintenance on the same visit?",
-                    a: "Yes. Both add-ons can be done in the same visit on top of your Window Type or Split Type cleaning. This is the most thorough option for older or heavily used units. Contact us at 0938-503-2512 to arrange this in Alabel or General Santos City.",
+                    a: "NJ Aircon Services charges from ₱650 per unit for Window Type and ₱1,325 per unit for Split Type cleaning in General Santos City and Sarangani Province.",
                   },
                 ].map((faq) => (
                   <div key={faq.q} className="border border-sky-100 rounded-xl overflow-hidden">

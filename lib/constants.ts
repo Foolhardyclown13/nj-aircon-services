@@ -59,21 +59,6 @@ export const SERVICE_OPTIONS = SERVICE_CATEGORIES.flatMap((cat) =>
   }))
 );
 
-export const ADD_ONS = [
-  {
-    name: "Deep Clean / Chemical Wash",
-    description:
-      "Full chemical treatment of internal components. Recommended when the unit hasn't been cleaned in over a year, has a musty smell, or is visibly dirty inside.",
-    icon: "🧪",
-  },
-  {
-    name: "Preventive Maintenance",
-    description:
-      "Complete inspection of electrical connections, refrigerant level, and performance. Best for older units or commercial aircons.",
-    icon: "🔧",
-  },
-];
-
 // Shown on the booking page
 export const SERVICE_INCLUDES = [
   "Pressure washing of the unit",
