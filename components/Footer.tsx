@@ -39,7 +39,7 @@ export default function Footer() {
                     href="/#services"
                     className="text-gray-400 text-sm hover:text-primary transition-colors"
                   >
-                    {service.name} — ₱{service.tiers[0].price.toLocaleString()}+
+                    {service.name} — ₱{service.tiers[0].price.toLocaleString()}{service.tiers.length > 1 ? "+" : ""}
                   </a>
                 </li>
               ))}

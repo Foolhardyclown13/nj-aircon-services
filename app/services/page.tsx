@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import PriceSelector from "@/components/PriceSelector";
 import { SERVICE_CATEGORIES, BUSINESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -34,7 +35,7 @@ export default function ServicesPage() {
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {SERVICE_CATEGORIES.map((service, index) => (
+            {SERVICE_CATEGORIES.map((service) => (
               <div key={service.name} className="bg-light-blue rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow flex flex-col">
                 <div className="relative h-48">
                   <Image
@@ -45,28 +46,14 @@ export default function ServicesPage() {
                   />
                 </div>
                 <div className="p-7 flex flex-col flex-1">
-                  <div className="flex items-center gap-3 mb-2">
-                    <span className="text-2xl">{service.icon}</span>
-                    <h2 className="font-poppins font-extrabold text-lg text-navy leading-tight">
-                      {service.name}
-                    </h2>
-                  </div>
+                  <h2 className="font-poppins font-extrabold text-lg text-navy leading-tight mb-2">
+                    {service.name}
+                  </h2>
                   <p className="text-gray-400 text-xs mb-3">{service.duration}</p>
                   <p className="text-gray-600 text-sm leading-relaxed mb-6">{service.description}</p>
 
-                  {/* Tier pricing table */}
-                  <div className="mt-auto rounded-xl overflow-hidden border border-sky-200 mb-5">
-                    <div className="bg-navy px-4 py-2">
-                      <p className="text-white text-xs font-poppins font-semibold uppercase tracking-wide">Pricing per unit</p>
-                    </div>
-                    {service.tiers.map((tier) => (
-                      <div key={tier.hp} className="flex items-center justify-between px-4 py-3 border-b border-sky-100 last:border-0 bg-white">
-                        <span className="text-gray-500 text-sm">{tier.hp}</span>
-                        <span className="font-poppins font-extrabold text-primary text-xl">
-                          ₱{tier.price.toLocaleString()}
-                        </span>
-                      </div>
-                    ))}
+                  <div className="mt-auto mb-5">
+                    <PriceSelector serviceName={service.name} tiers={service.tiers} />
                   </div>
 
                   <Link

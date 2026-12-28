@@ -452,8 +452,7 @@ export default function GetAQuotePage() {
                             <div className="flex-1 min-w-0">
                               <p className="font-poppins font-semibold text-navy text-sm">{cat.name}</p>
                               <p className="text-gray-400 text-xs">
-                                {cat.tiers[0].hp}: ₱{cat.tiers[0].price.toLocaleString()} &nbsp;·&nbsp;
-                                {cat.tiers[1].hp}: ₱{cat.tiers[1].price.toLocaleString()}
+                                {cat.tiers.map((tier) => `${tier.hp}: ₱${tier.price.toLocaleString()}`).join(" · ")}
                               </p>
                             </div>
                           </label>

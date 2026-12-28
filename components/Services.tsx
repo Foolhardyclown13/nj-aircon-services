@@ -1,4 +1,5 @@
 import Image from "next/image";
+import PriceSelector from "@/components/PriceSelector";
 import { SERVICE_CATEGORIES } from "@/lib/constants";
 
 export default function Services() {
@@ -25,7 +26,6 @@ export default function Services() {
                   : "bg-light-blue text-navy"
               }`}
             >
-              <span className="text-4xl">{service.icon}</span>
               <div>
                 <h3
                   className={`font-poppins font-bold text-lg mb-1 ${
@@ -50,27 +50,12 @@ export default function Services() {
                 {service.description}
               </p>
 
-              {/* Tier pricing */}
-              <div className={`mt-auto rounded-xl overflow-hidden border ${index === 2 ? "border-white/20" : "border-sky-200"}`}>
-                {service.tiers.map((tier, i) => (
-                  <div
-                    key={tier.hp}
-                    className={`flex items-center justify-between px-4 py-2.5 ${
-                      i < service.tiers.length - 1
-                        ? index === 2
-                          ? "border-b border-white/20"
-                          : "border-b border-sky-200"
-                        : ""
-                    } ${index === 2 ? "bg-white/10" : "bg-white/60"}`}
-                  >
-                    <span className={`text-xs font-semibold ${index === 2 ? "text-sky-100" : "text-gray-500"}`}>
-                      {tier.hp}
-                    </span>
-                    <span className={`font-poppins font-extrabold text-lg ${index === 2 ? "text-white" : "text-primary"}`}>
-                      ₱{tier.price.toLocaleString()}
-                    </span>
-                  </div>
-                ))}
+              <div className="mt-auto">
+                <PriceSelector
+                  serviceName={service.name}
+                  tiers={service.tiers}
+                  highlighted={index === 2}
+                />
               </div>
             </div>
           ))}
