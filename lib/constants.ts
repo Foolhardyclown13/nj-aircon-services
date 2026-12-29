@@ -3,15 +3,15 @@ export const BUSINESS = {
   phone: "0938-503-2512",
   facebookUrl: "https://www.facebook.com/CoolTechApplianceServices", // TODO: Update when page name changes
   facebookMessengerUrl: "https://m.me/CoolTechApplianceServices", // TODO: Update when page name changes
-  hours: "Monday to Saturday, 9 AM – 5 PM",
-  openingHoursSchema: "Mo-Sa 09:00-17:00", // Format Google reads
+  hours: "daily, 9 AM – 5 PM",
+  openingHoursSchema: "Mo-Su 09:00-17:00", // Format Google reads
   serviceArea: "General Santos City & nearby areas",
   email: "", // Optional: add your email address
 };
 
 // Keep in sync with hours and openingHoursSchema above
 export const OPENING_HOURS = [
-  { day: "Sunday", time: "Closed" },
+  { day: "Sunday", time: "9:00 AM – 5:00 PM" },
   { day: "Monday", time: "9:00 AM – 5:00 PM" },
   { day: "Tuesday", time: "9:00 AM – 5:00 PM" },
   { day: "Wednesday", time: "9:00 AM – 5:00 PM" },
