@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { BUSINESS } from "@/lib/constants";
+import { BUSINESS, OPENING_HOURS } from "@/lib/constants";
 
 export default function Contact() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -232,6 +232,20 @@ export default function Contact() {
                   </div>
                 </div>
               </div>
+            </div>
+
+            <div className="bg-light-blue rounded-2xl p-8 shadow-sm">
+              <h3 className="font-poppins font-bold text-navy text-xl mb-4">
+                Opening Hours
+              </h3>
+              <dl className="flex flex-col gap-2">
+                {OPENING_HOURS.map(({ day, time }) => (
+                  <div key={day} className="flex justify-between gap-4">
+                    <dt className="text-gray-600">{day}</dt>
+                    <dd className="text-navy font-semibold">{time}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
 
             <a
