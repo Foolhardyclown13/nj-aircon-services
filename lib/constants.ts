@@ -45,7 +45,7 @@ export const SERVICE_CATEGORIES = [
     description:
       "Full disassembly and thorough cleaning for standard split-type units — indoor and outdoor unit included.",
     tiers: [
-      { hp: "1 HP – 2.5 HP", price: 925 },
+      { hp: "1 HP – 2.5 HP", price: 1125 },
     ],
   },
   {
