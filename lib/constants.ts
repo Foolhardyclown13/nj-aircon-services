@@ -36,6 +36,7 @@ export const SERVICE_CATEGORIES = [
     tiers: [
       { hp: "0.5 HP", price: 650 },
       { hp: "1 HP – 1.5 HP", price: 825 },
+      { hp: "Over 1.5 HP", price: 925 },
     ],
   },
   {
