@@ -27,6 +27,7 @@ type SelectedServices = Record<string, ServiceLine>;
 type FormData = {
   name: string;
   phone: string;
+  email: string;
   area: string;
   address: string;
   selectedServices: SelectedServices;
@@ -86,6 +87,7 @@ function buildCalendarUrl(data: FormData) {
       `👤 CUSTOMER`,
       `Name: ${data.name}`,
       `Phone: ${data.phone}`,
+      data.email ? `Email: ${data.email}` : "",
       data.message ? `Notes: ${data.message}` : "",
       ``,
       `📞 NJ Aircon Services`,
@@ -127,6 +129,7 @@ function buildCalendarUrl(data: FormData) {
 const EMPTY_FORM: FormData = {
   name: "",
   phone: "",
+  email: "",
   area: "",
   address: "",
   selectedServices: {},
@@ -213,6 +216,7 @@ export default function BookPage() {
           subject: `New Booking — ${formData.name} | ${totalUnits} unit${totalUnits !== 1 ? "s" : ""} | ${formData.area}`,
           name: formData.name,
           phone: formData.phone,
+          ...(formData.email && { email: formData.email }),
           area: formData.area,
           address: formData.address,
           services: servicesText,
@@ -378,6 +382,15 @@ export default function BookPage() {
                   <label htmlFor="phone" className="block font-poppins font-semibold text-navy text-sm mb-2">Phone Number</label>
                   <input id="phone" name="phone" type="tel" required placeholder="09XX-XXX-XXXX"
                     value={formData.phone} onChange={handleChange}
+                    className="w-full border border-sky-200 rounded-xl px-4 py-3 text-navy focus:outline-none focus:ring-2 focus:ring-primary bg-white" />
+                </div>
+
+                <div>
+                  <label htmlFor="email" className="block font-poppins font-semibold text-navy text-sm mb-2">
+                    Email <span className="text-gray-400 font-normal">(optional)</span>
+                  </label>
+                  <input id="email" name="email" type="email" autoComplete="email" placeholder="juan@email.com"
+                    value={formData.email} onChange={handleChange}
                     className="w-full border border-sky-200 rounded-xl px-4 py-3 text-navy focus:outline-none focus:ring-2 focus:ring-primary bg-white" />
                 </div>
 
