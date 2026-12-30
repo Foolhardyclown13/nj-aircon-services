@@ -20,6 +20,18 @@ export const OPENING_HOURS = [
   { day: "Saturday", time: "9:00 AM – 5:00 PM" },
 ];
 
+// Start times customers can pick on the booking and quote pages.
+// Lunch break is 12 PM to 1 PM.
+export const TIME_SLOTS = [
+  { value: "09:00", label: "9:00 AM" },
+  { value: "10:00", label: "10:00 AM" },
+  { value: "11:00", label: "11:00 AM" },
+  { value: "13:00", label: "1:00 PM" },
+  { value: "14:00", label: "2:00 PM" },
+  { value: "15:00", label: "3:00 PM" },
+  { value: "16:00", label: "4:00 PM" },
+];
+
 export const SERVICE_AREAS = [
   { name: "General Santos City", note: "Full coverage across GenSan" },
   { name: "Alabel", note: "Serving Alabel, Sarangani Province" },
