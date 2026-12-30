@@ -140,3 +140,7 @@ export const WHY_CHOOSE_US = [
       "We're not done until you're happy. Our work is backed by our commitment to quality service.",
   },
 ];
+
+// ElevenLabs AI receptionist button on the homepage. Set to "" to hide it.
+// This ID is public by design (it is not an API key).
+export const RECEPTIONIST_AGENT_ID: string = "agent_0401mb1fw41sfzj9yqt2pz722dn6";
